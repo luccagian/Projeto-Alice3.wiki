@@ -4,7 +4,7 @@ Neste trabalho é possível notar os objetivos de desenvolvimento 10 e 16, abord
 
 # Storyboard
 
-<img width="1078" height="1600" alt="image" src="https://github.com/user-attachments/assets/c38497c7-bcee-44ca-81ab-bf4390a44753" />
+![WhatsApp Image 2025-11-05 at 19 41 12](https://github.com/user-attachments/assets/f93a302f-cabd-404e-b609-c6e43e37982d)
 
 # Planejamento de implementação
 
