@@ -81,3 +81,10 @@ Concorrência: doTogether, during
 
 Persistência: Variáveis de mundo usadas no fim
 
+# Link para os vídeos 
+
+Vídeo do trabalho:
+https://youtu.be/Yece7uNkk3w
+
+Vídeo explicando os conceitos usados no trabalho:
+https://youtu.be/9n8iuzxR-c0
